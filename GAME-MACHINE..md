@@ -1,0 +1,2 @@
+# Need Statement
+A new shopping mall in Hubballi is interested in having an innovative interactive robotic game in their gaming centre.Though the client mentioned the claw machine as an example,they are not very keen on that game machine
