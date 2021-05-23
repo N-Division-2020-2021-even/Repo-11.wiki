@@ -23,7 +23,7 @@
 * The product is less in size so that it can be delivered easily during the lockdown and can definitely provide a good time with your siblings and family.
 
 # Problem definition version 1.3:
-### * Design a semi-automatic gaming machine ,must be     light weighted ,easily portable ,user-friendly  easily recyclable  in nature....The machine must have of length 100cm and breadth 50cm , height should be less than the waist height and should be rectangular in shape and 2 players can play at a time and budget to build it should not cross RS-4000.Machine should be efficient and durable . LED lights can be fixed on the board so that it can be played at night 
+### * Design a Semi-automatic gaming machine ,must be light weighted ,easily portable ,user-friendly  easily recyclable  in nature....The machine must have of length 100cm and breadth 50cm , height should be less than the waist height and should be rectangular in shape and 2 players can play at a time and budget to build it should not cross RS-4000.Machine should be efficient and durable . LED lights can be fixed on the board so that it can be played at night.
 
 
 
