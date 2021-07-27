@@ -5,7 +5,7 @@
 
 |8.2 Display Unit|
 |----------------|
-|![c05d2fb7-3404-42ed-8600-6fdc3223a3cf](https://user-images.githubusercontent.com/83800472/124876239-66cbbe00-dfe7-11eb-9992-3cfd78d042d6.jpg)|
+|![d565f7b1-964e-412a-83b5-1b94cedf8632](https://user-images.githubusercontent.com/83800472/127109149-d2bf6a7d-58a6-4080-90e3-0944d247942c.jpg)|
 
 
 |       |
